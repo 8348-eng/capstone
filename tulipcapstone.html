@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>QuickBite — Food Delivery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="#" class="brand" aria-label="QuickBite homepage">QuickBite</a>
+
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <ul>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#offers">Offers</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="cta-btn" id="orderNow">Order Now</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home" aria-label="Hero banner">
+      <div class="container hero-inner">
+        <div class="hero-left">
+          <h1 class="hero-title">Delicious meals <span class="accent">delivered</span> to your door</h1>
+          <p class="hero-sub">Fast delivery · Real-time tracking · Popular local restaurants</p>
+
+          <form class="search-form" action="#" aria-label="Search meals">
+            <label for="search" class=      <form class="search-form" action="#" aria-label="Search meals">
+            <label for="search" class="sr-only">Search for dishes or restaurants</label>
+            <input id="search" type="search" placeholder="Search dishes or restaurants..." />
+            <button type="submit">Search</button>
+          </form>
+
+          <div class="hero-stats">
+            <div><strong>5+</strong> min avg delivery</div>
+            <div><strong>200+</strong> restaurants</div>
+            <div><strong>24/7</strong> support</div>
+          </div>
+        </div>
+
+        <div class="hero-right" aria-hidden="true">
+          <!-- simple animated plate image (SVG fallback via CSS) -->
+          <div class="hero-plate" role="img" aria-label="Plate with food illustration"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAIN CONTENT: menu + filters -->
+    <section class="container layout" id="menu" aria-label="Menu and filters">
+      <!-- SIDEBAR / FILTERS -->
+      <aside class="filters" aria-label="Menu filters">
+        <h2>Filters</h2>
+        <form>
+          <div class="filter-group">
+            <label>Category</label>
+            <select aria-label="Category filter">
+              <option>All</option>
+              <option>Pizza</option>
+              <option>Burgers</option>
+              <option>Sushi</option>
+              <option>Indian</option>
+              <option>Desserts</option>
+            </select>
+          </div>
+    <div class="filter-group">
+            <label>Price</label>
+            <div class="range-row">
+              <input type="radio" name="price" id="p1" checked />
+              <label for="p1">Any</label>
+            </div>
+            <div class="range-row">
+              <input type="radio" name="price" id="p2" />
+              <label for="p2">Under ₹200</label>
+            </div>
+            <div class="range-row">
+              <input type="radio" name="price" id="p3" />
+              <label for="p3">₹200 - ₹500</label>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <label>Ratings</label>
+            <div class="range-row">
+              <input type="checkbox" id="4+" />
+              <label for="4+">4.0 & up</label>
+            </div>
+            <div class="range-row">
+              <input type="checkbox" id="veg" />
+              <label for="veg">Veg only</label>
+            </div>
+          </div>
+
+          <button class="filter-apply" type="button">Apply</button>
+        </form>
+      </aside>
+  <!-- GRID OF CARDS -->
+      <section class="menu-grid" aria-label="Food menu">
+        <h2 class="section-title">Popular right now</h2>
+
+        <div class="cards">
+          <!-- Project-style card 1 -->
+          <article class="card" tabindex="0">
+            <div class="card-media" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?q=80&w=800&auto=format&fit=crop" alt="Margherita Pizza" />
+            </div>
+            <div class="card-body">
+              <h3>Margherita Pizza</h3>
+              <p class="desc">Classic tomato-sauce pizza topped with fresh basil and mozzarella.</p>
+              <div class="card-meta">
+                <span class="price">₹249</span>
+                <span class="rating">⭐ 4.6</span>
+              </div>
+              <div class="card-actions">
+                <button class="btn-outline">Details</button>
+                <button class="btn-primary">Add</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- card 2 -->
+          <article class="card" tabindex="0">
+            <div class="card-media">
+              <img src="https://images.unsplash.com/photo-1604908177522-33b46db0b5d9?q=80&w=800&auto=format&fit=crop" alt="Cheese Burger" />
+            </div>
+            <div class="card-body">
+              <h3>Cheese Burger</h3>
+              <p class="desc">Juicy beef patty, melted cheese, fresh lettuce, and house sauce.</p>
+              <div class="card-meta">
+                <span class="price">₹199</span>
+                <span class="rating">⭐ 4..5</span>
+              </div>
+              <div class="card-actions">
+                <button class="btn-outline">Details</button>
+                <button class="btn-primary">Add</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- card 3 -->
+          <article class="card" tabindex="0">
+            <div class="card-media">
+              <img src="https://images.unsplash.com/photo-1606756796193-3c6c6d6d7b5b?q=80&w=800&auto=format&fit=crop" alt="Sushi Platter" />
+            </div>
+            <div class="card-body">
+              <h3>Sushi Platter</h3>
+              <p class="desc">Assorted nigiri and rolls with soy and wasabi on the side.</p>
+              <div class="card-meta">
+                <span class="price">₹499</span>
+                <span class="rating">⭐ 4.8</span>
+              </div>
+              <div class="card-actions">
+                <button class="btn-outline">Details</button>
+                <button class="btn-primary">Add</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- card 4 -->
+          <article class="card" tabindex="0">
+            <div class="card-media">
+              <img src="https://images.unsplash.com/photo-1604908177523-5f7f9b2a6a9a?q=80&w=800&auto=format&fit=crop" alt="Gulab Jamun" />
+            </div>
+<div class="card-body">
+              <h3>Gulab Jamun</h3>
+              <p class="desc">Soft fried dumplings soaked in sweet syrup — a classic dessert.</p>
+              <div class="card-meta">
+                <span class="price">₹129</span>
+                <span class="rating">⭐ 4.7</span>
+              </div>
+              <div class="card-actions">
+                <button class="btn-outline">Details</button>
+                <button class="btn-primary">Add</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </section>
+
+    <!-- OFFERS -->
+    <section class="offers container" id="offers" aria-label="Offers">
+      <h2 class="section-title">Offers & Combos</h2>
+      <div class="offer-cards">
+        <article class="offer">Flat 20% off on orders above ₹399</article>
+        <article class="offer">Free delivery on first 3 orders</article>
+        <article class="offer">Buy 1 Get 1 on select pizzas (Tue)</article>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about container" id="about" aria-label="About QuickBite">
+      <h2 class="section-title">About QuickBite</h2>
+      <p>
+        QuickBite connects you with trusted local restaurants and delivers fresh meals fast.
+        We use live tracking and transparent pricing — delicious food without the wait.
+      </p>
+    </section>
+
+    <!-- CONTACT / SIGNUP -->
+<section class="contact container" id="contact" aria-label="Contact and Sign up">
+      <h2 class="section-title">Contact / Sign up</h2>
+      <form class="contact-grid" action="#" aria-label="Contact form">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input id="name" type="text" placeholder="Your name" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input id="email" type="email" placeholder="you@example.com" required />
+        </div>
+        <div class="form-group full">
+          <label for="message">Message</label>
+          <textarea id="message" rows="4" placeholder="Any questions?"></textarea>
+        </div>
+        <div class="form-actions">
+          <button class="btn-primary" type="submit">Send</button>
+          <button class="btn-outline" type="reset">Reset</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p>© 2025 QuickBite — Built for Web Dev Lab Assignment</p>
+      <nav aria-label="Footer links" class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </nav>
+    </div>
+  </footer>
+onal) -->
+  <script>
+    // Keep minimal: simple focus/keyboard accessibility could be added if needed
+    document.querySelectorAll('.card .btn-primary').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        alert('Added to cart (demo)');
+      });
+    });
+  </script>
+</body>
+</html>
+  <!-- Minimal JS for mobile menu (optional) -->
+  <script>
+    // Keep minimal: simple focus/keyboard accessibility could be added if needed
+    document.querySelectorAll('.card .btn-primary').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        alert('Added to cart (demo)');
+      });
+    });
+  </script>
+</body>
+</html>
